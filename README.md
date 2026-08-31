@@ -53,6 +53,13 @@ Welcome to **Smart-Ecommerce**! This is a responsive, feature-rich, and beautifu
 └── index.html              # Main landing page
 ```
 
+## Note on Architecture & Dependencies
+
+*   **Backend:** This project is a **static frontend-only template**. It does not have a backend, server-side language, or database included.
+*   **Dependencies:** No package manager (like npm, pip, or composer) is used. There is no need to install dependencies.
+*   **Environment Variables:** Since there is no backend or build process, this project does not use `.env` files.
+*   **Payments / Stripe:** There are no actual payment gateway integrations. Any mention of "stripe" in the source code refers strictly to Bootstrap's styling class for tables (`table-striped`), not the Stripe payment processor.
+
 ## Getting Started
 
 1.  **Clone the repository:**
